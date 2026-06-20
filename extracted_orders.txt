@@ -1,0 +1,126 @@
+<USER_REQUEST>
+"orders": [
+        {
+            "OrderID": "ORD-2024-0001",
+            "OrderDate": "17/08/2024",
+            "DeliveryDate": "2024-08-22",
+            "CustomerID": "CUST-8113",
+            "ProductID": "PROD-1002",
+            "BranchID": "BR-KGL1",
+            "EmployeeID": "EMP-110",
+            "Quantity": 2,
+            "AppliedDiscountUSD": 4.58
+        },
+        {
+            "OrderID": "ORD-2024-0002",
+            "OrderDate": "2024-02-22",
+            "DeliveryDate": "2024-02-24",
+            "CustomerID": "CUST-8026",
+            "ProductID": "PROD-1009",
+            "BranchID": "BR-ABJ1",
+            "EmployeeID": "EMP-108",
+            "Quantity": 1,
+            "AppliedDiscountUSD": 0.55
+        },
+        {
+            "OrderID": "ORD-2024-0003",
+            "OrderDate": "11-15-2024",
+            "DeliveryDate": "2024-11-22",
+            "CustomerID": "CUST-8121",
+            "ProductID": "PROD-1004",
+            "BranchID": "BR-KGL1",
+            "EmployeeID": "EMP-110",
+            "Quantity": 3,
+            "AppliedDiscountUSD": 3.32
+        },
+        {
+            "OrderID": "ORD-2024-0004",
+            "OrderDate": "2024-12-27",
+            "DeliveryDate": "2024-12-29",
+            "CustomerID": "CUST-8057",
+            "ProductID": "PROD-1006",
+            "BranchID": "BR-ACC1",
+            "EmployeeID": "EMP-103",
+            "Quantity": 2,
+            "AppliedDiscountUSD": 4.0
+        },
+        {
+            "OrderID": "ORD-2024-0005",
+            "OrderDate": "26/06/2024",
+            "DeliveryDate": "2024-06-28",
+            "CustomerID": "CUST-8090",
+            "ProductID": "PROD-1004",
+            "BranchID": "BR-ACC1",
+            "EmployeeID": "EMP-103",
+            "Quantity": 1,
+            "AppliedDiscountUSD": 4.7
+        },
+        {
+            "OrderID": "ORD-2024-0006",
+            "OrderDate": "2024-03-07",
+            "DeliveryDate": "2024-03-13",
+            "CustomerID": "CUST-8119",
+            "ProductID": "PROD-1006",
+            "BranchID": "BR-NB
+<truncated 45216 bytes>
+        "CustomerID": "CUST-8011",
+            "ProductID": "PROD-1006",
+            "BranchID": "BR-ACC1",
+            "EmployeeID": "EMP-105",
+            "Quantity": 5,
+            "AppliedDiscountUSD": 3.54
+        },
+        {
+            "OrderID": "ORD-2024-0134",
+            "OrderDate": "11/02/2024",
+            "DeliveryDate": "2024-02-12",
+            "CustomerID": "CUST-8042",
+            "ProductID": "PROD-1008",
+            "BranchID": "BR-CPT1",
+            "EmployeeID": "EMP-106",
+            "Quantity": 5,
+            "AppliedDiscountUSD": 4.64
+        },
+        {
+            "OrderID": "ORD-2024-0135",
+            "OrderDate": "25/08/2024",
+            "DeliveryDate": "2024-08-27",
+            "CustomerID": "CUST-8106",
+            "ProductID": "PROD-1009",
+            "BranchID": "BR-NBO1",
+            "EmployeeID": "EMP-104",
+            "Quantity": 3,
+            "AppliedDiscountUSD": 4.93
+        },
+        {
+            "OrderID": "ORD-2024-0136",
+            "OrderDate": "04/01/2024",
+            "DeliveryDate": "2024-01-08",
+            "CustomerID": "CUST-8116",
+            "ProductID": "PROD-1008",
+            "BranchID": "BR-NBO1",
+            "EmployeeID": "EMP-104",
+            "Quantity": 1,
+            "AppliedDiscountUSD": 4.09
+        },
+        {
+            "OrderID": "ORD-2024-0137",
+            "OrderDate": "2024-02-24",
+            "DeliveryDate": "2024-02-29",
+            "CustomerID": "CUST-8007",
+            "ProductID": "PROD-1005",
+            "BranchID": "BR-CPT1",
+            "EmployeeID": "EMP-110",
+            "Quantity": 4,
+            "AppliedDiscountUSD": 1.36
+        },
+        {
+            "OrderID": "ORD-2024-0138",
+            "OrderDate": "15/02/2024",
+            "DeliveryDate": "2024-02-22",
+            "CustomerID": "CUST-8005",
+            "ProductID": "PROD-1006",
+            "BranchID": "BR-LO
+<truncated 164016 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.

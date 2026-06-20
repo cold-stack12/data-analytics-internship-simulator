@@ -1,0 +1,8 @@
+BranchID,BranchName,City,RegionID,SquareMeters,OpenDate
+BR-LOS1,Lagos Ikeja Hub,Lagos,REG-WA1,1200,2019-03-15
+BR-ABJ1,Abuja Garki Store,Abuja,REG-WA1,850,2020-11-22
+BR-ACC1,Accra Mall Branch,Accra,REG-WA2,1050,2021-01-05
+BR-NBO1,Nairobi CBD Hub,Nairobi,REG-EA1,1400,2019-06-12
+BR-KGL1,Kigali Heights Store,Kigali,REG-EA2,700,2021-08-18
+BR-JNB1,Sandton City Hub,Johannesburg,REG-SA1,1800,2018-02-01
+BR-CPT1,V&A Waterfront Store,Cape Town,REG-SA1,1500,2019-10-30

@@ -1,0 +1,10 @@
+EmployeeID,EmployeeName,JobRole,BranchID,BaseSalary,EmailAddress
+EMP-101,fatou diallo,Senior Sales Exec,BR-LOS1,25000,fatou.diallo@zamanimarket.com
+EMP-102,Ibrahim Bello,Sales Associate,BR-LOS1,14000,ibrahim.bello@zamanimarket.com
+EMP-103,Kwame Appiah,Sales Associate,BR-ACC1,13500,kwame.appiah@zamanimarket.com
+EMP-104,Njeri Mwangi,Branch Manager,BR-NBO1,38000,njeri.mwangi@zamanimarket.com
+EMP-105,Kofi Mensah,Sales Associate,BR-ACC1,13500,kofi.mensah@market
+EMP-106,Zanele Dlamini,Senior Sales Exec,BR-JNB1,27000,zanele.dlamini@zamanimarket.com
+EMP-107,Tendai Moyo,Sales Associate,BR-JNB1,14500,tendai.moyo@zamanimarket.com
+EMP-108,Amina Alao,Sales Associate,BR-ABJ1,14000,amina.alao@zamanimarket.com
+EMP-110,Mwayi Phiri,Fulfillment Officer,BR-KGL1,12000,mwayi.phiri@zamanimarket.com

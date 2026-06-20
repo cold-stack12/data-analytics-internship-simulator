@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,SubCategory,CostPriceUSD,StandardRetailPriceUSD
+PROD-1001,Kente Print Blazer,Apparel,Outerwear,18.5,45
+PROD-1002,Safari Canvas Backpack,Apparel,Bags,12,30
+PROD-1003,Afro-Glow Shea Butter Cream,Beauty & Cosmetics,Skincare,4.2,12.5
+PROD-1004,Kilima Sound Wireless Earbuds,Apparel,Audio Gear,15,40
+PROD-1005,Nile Smart Watch v4,Consumer Electronics,Wearables,45,110
+PROD-1006,Serengeti Leather Sandals,Apparel,Footwear,14,35
+PROD-1007,Baobab Extract Face Serum,Beauty & Cosmetics,Skincare,6.8,22
+PROD-1008,Zamani PowerBank 20k mAh,Consumer Electronics,Power,8,25
+PROD-1009,Ankara Accent Chair,Home & Living,Furniture,65,175
+PROD-1010,Zulu Beaded Necklace,Apparel,Accessories,3.5,15

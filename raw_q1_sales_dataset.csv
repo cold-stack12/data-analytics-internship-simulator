@@ -1,0 +1,101 @@
+order_id,product_id,product_name,category,price,quantity,brand,sku
+1001,101,iphone 15 pro,Electronics,999,5,apple,AAPL-IP15P
+1001,104,Logitech MX Master 3S,Accessories,,10,Logitech,LOGI-MX3S
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1002,102,MacBook Air M3,Electronics,1099,2,Apple,AAPL-MBAM3
+1003,105,Dell UltraSharp 27,Electronics,449,8,Dell,DELL-U27
+1004,106,ipad pro 11,Electronics,799,3,Apple,AAPL-IPP11
+1005,101,iPhone 15 Pro,Electronics,999,8,Apple,AAPL-IP15P
+1005,101,iPhone 15 Pro,Electronics,999,8,Apple,AAPL-IP15P
+1005,110,Samsung T7 SSD 2TB,Accessories,159,15,Samsung,SAMS-T7-2T
+1006,109,bose quietcomfort ultra,Audio,429,6,Bose,BOSE-QCU
+1007,102,MacBook Air M3,Electronics,1099,4,Apple,AAPL-MBAM3
+1007,107,Keychron K2 Keyboard,Accessories,,12,Keychron,KEYC-K2
+1008,108,Anker USB-C Docking Station,Accessories,149,5,Anker,ANKR-USBC
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1011,111,Google Pixel 8 Pro,Electronics,899,1,Google,GOOG-P8P
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1011,114,Lenovo ThinkPad X1 Carbon,Electronics,1349,4,lenovo,LNV-X1C12
+1011,117,apple airpods pro 2,Audio,249,7,Apple,AAPL-APP2
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1011,120,CalDigit TS4 Thunderbolt Hub,Accessories,399,10,CalDigit,CALD-TS4
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1011,123,Apple MagSafe Case,accessories,49,1,Apple,AAPL-MSC
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1011,126,Netgear Nighthawk Router,Networking,299,4,Netgear,NTGR-NH
+1011,129,WD Red Plus NAS 8TB,Storage,179,7,,WD-RED8T
+1011,132,DJI Mini 4 Pro Drone,,759,10,DJI,DJI-M4P
+1011,135,Audio-Technica AT-LP120X,,349,1,Audio-Technica,AT-LP120X
+1011,138,Shure SM7B Vocal Mic,Audio,399,4,Shure,SHUR-SM7B
+1012,102,macbook air m3,Electronics,1099,11,Apple,AAPL-MBAM3
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1012,105,Dell UltraSharp 27,Electronics,449,2,Dell,DELL-U27
+1012,108,Anker USB-C Docking Station,Accessories,,5,,ANKR-USBC
+1012,111,google pixel 8 pro,Electronics,,8,Google,GOOG-P8P
+1012,114,Lenovo ThinkPad X1 Carbon,,1349,11,,LNV-X1C12
+1012,117,Apple AirPods Pro 2,Audio,,2,Apple,AAPL-APP2
+1012,120,CalDigit TS4 Thunderbolt Hub,Accessories,399,5,,CALD-TS4
+1012,123,Apple MagSafe Case,Accessories,49,8,Apple,AAPL-MSC
+1012,126,Netgear Nighthawk Router,,299,11,Netgear,NTGR-NH
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1012,129,WD Red Plus NAS 8TB,Storage,179,2,Western Digital,WD-RED8T
+1012,132,DJI Mini 4 Pro Drone,Electronics,759,5,DJI,DJI-M4P
+1012,135,Audio-Technica AT-LP120X,,349,8,Audio-Technica,AT-LP120X
+1012,138,Shure SM7B Vocal Mic,Audio,,11,Shure,SHUR-SM7B
+1013,103,sony wh-1000xm5,Audio,349,7,Sony,SONY-XM5
+1013,106,ipad pro 11,Electronics,799,10,Apple,AAPL-IPP11
+1013,109,Bose QuietComfort Ultra,,429,1,Bose,BOSE-QCU
+1002,102,MacBook Air M3,,1099,2,Apple,AAPL-MBAM3
+1013,112,Samsung Galaxy Tab S9,Electronics,749,4,Samsung,SAMS-GTS9
+1013,115,ASUS ROG Strix Monitor 32in.,Electronics,599,7,,ASUS-ROG32
+1013,118,Sonos Beam Soundbar,,449,10,Sonos,SONO-BEAM2
+1013,121,Logitech C920 Webcam,Accessories,69,1,Logitech,LOGI-C920
+1013,124,Rain Design mStand,Accessories,49,4,Rain Design,RAIN-MSTND
+1013,127,Cisco SG350 Switch,Networking,349,7,Cisco,CSCO-SG350
+1013,130,SanDisk Extreme Pro USB 256GB,storage,39,10,SanDisk,SNDK-EP256
+1013,133,Kindle Paperwhite 16GB,Electronics,149,1,Amazon,AMZN-KPW16
+1013,136,SteelSeries Arctis Nova 7,Audio,179,4,SteelSeries,SS-ARCT7
+1013,139,Crucial X9 Pro 2TB SSD,Storage,149,7,Crucial,CRUC-X9P2
+1014,104,Logitech MX Master 3S,accessories,99,3,Logitech,LOGI-MX3S
+1014,107,keychron k2 keyboard,Accessories,79,6,Keychron,KEYC-K2
+1014,110,samsung t7 ssd 2tb,Accessories,159,9,Samsung,SAMS-T7-2T
+1014,113,Apple Watch Ultra 2,Electronics,,12,Apple,AAPL-AWU2
+1014,116,JBL Charge 5 Speaker,Audio,179,3,JBL,JBL-CHG5
+1014,119,Razer DeathAdder V3,Accessories,89,6,Razer,RAZR-DA3
+1014,122,Anker 100W USB-C Charger,Accessories,55,9,Anker,ANKR-100W
+1014,125,TP-Link Deco Mesh System,Networking,,12,,TPLK-DECO
+1014,128,Samsung 990 Pro SSD 2TB,Storage,,3,Samsung,SAMS-990P
+1014,131,GoPro Hero 12 Black,Electronics,399,6,GoPro,GOPR-H12
+1014,134,Blue Yeti USB Microphone,audio,,9,Blue,BLUE-YETI
+1014,137,Sony Soundbar HT-S400,audio,,12,Sony,SONY-S400
+1014,140,Synology DS224+ NAS,Storage,299,3,Synology,SYNO-DS224
+1015,105,dell ultrasharp 27,electronics,449,11,Dell,DELL-U27
+1015,108,Anker USB-C Docking Station,Accessories,149,2,Anker,ANKR-USBC
+1015,111,google pixel 8 pro,Electronics,899,5,Google,GOOG-P8P
+1015,114,Lenovo ThinkPad X1 Carbon,Electronics,1349,8,,LNV-X1C12
+1015,117,apple airpods pro 2,Audio,249,11,apple,AAPL-APP2
+1015,120,caldigit ts4 thunderbolt hub,Accessories,399,2,CalDigit,CALD-TS4
+1015,123,Apple MagSafe Case,Accessories,,5,Apple,AAPL-MSC
+1015,126,Netgear Nighthawk Router,Networking,299,8,Netgear,NTGR-NH
+1015,129,WD Red Plus NAS 8TB,Storage,179,11,Western Digital,WD-RED8T
+1015,132,DJI Mini 4 Pro Drone,Electronics,759,2,DJI,DJI-M4P
+1015,135,Audio-Technica AT-LP120X,Audio,349,5,Audio-Technica,AT-LP120X
+1015,138,Shure SM7B Vocal Mic,Audio,399,8,Shure,SHUR-SM7B
+1016,101,iPhone 15 Pro,Electronics,999,2,Apple,AAPL-IP15P
+1016,104,Logitech MX Master 3S,Accessories,99,5,Logitech,LOGI-MX3S
+1016,107,Keychron K2 Keyboard,Accessories,79,8,Keychron,KEYC-K2
+1016,110,Samsung T7 SSD 2TB,Accessories,159,11,Samsung,SAMS-T7-2T
+1016,113,apple watch ultra 2,Electronics,799,2,Apple,AAPL-AWU2
+1016,116,JBL Charge 5 Speaker,Audio,179,5,JBL,JBL-CHG5
+1016,119,Razer DeathAdder V3,Accessories,89,8,Razer,RAZR-DA3
+1016,122,Anker 100W USB-C Charger,Accessories,55,11,Anker,ANKR-100W
+1016,125,TP-Link Deco Mesh System,Networking,229,2,TP-Link,TPLK-DECO
+1016,128,Samsung 990 Pro SSD 2TB,Storage,189,5,Samsung,SAMS-990P
+1016,131,GoPro Hero 12 Black,Electronics,399,8,GoPro,GOPR-H12
+1016,134,Blue Yeti USB Microphone,Audio,129,11,Blue,BLUE-YETI
+1016,137,Sony Soundbar HT-S400,Audio,299,2,Sony,SONY-S400
+1016,140,Synology DS224+ NAS,Storage,299,5,Synology,SYNO-DS224
+1017,102,MacBook Air M3,Electronics,1099,10,Apple,AAPL-MBAM3
+1017,105,Dell UltraSharp 27,Electronics,449,1,Dell,DELL-U27
+1017,108,Anker USB-C Docking Station,Accessories,149,4,Anker,ANKR-USBC
+1017,111,Google Pixel 8 Pro,Electronics,899,7,Google,GOOG-P8P

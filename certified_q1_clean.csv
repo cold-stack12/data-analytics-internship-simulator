@@ -1,0 +1,12 @@
+order_id,product_id,product_name,category,price,quantity,revenue
+1001,101,iPhone 15 Pro,Electronics,999.00,5,4995.00
+1001,104,Logitech MX Master 3S,Accessories,99.00,10,990.00
+1002,102,MacBook Air M3,Electronics,1099.00,2,2198.00
+1003,105,Dell UltraSharp 27,Electronics,449.00,8,3592.00
+1004,106,iPad Pro 11,Electronics,799.00,3,2397.00
+1005,101,iPhone 15 Pro,Electronics,999.00,8,7992.00
+1005,110,Samsung T7 SSD 2TB,Accessories,159.00,15,2385.00
+1006,109,Bose QuietComfort Ultra,Audio,429.00,6,2574.00
+1007,102,MacBook Air M3,Electronics,1099.00,4,4396.00
+1007,107,Keychron K2 Keyboard,Accessories,79.00,12,948.00
+1008,108,Anker USB-C Docking Station,Accessories,149.00,5,745.00

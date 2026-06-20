@@ -1,0 +1,26 @@
+{
+  "name": "data-analytics-virtual-internship",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Simulation-based learning environment replicates data analyst workplace environments",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "data-analytics",
+    "simulation",
+    "internship",
+    "sql",
+    "dashboard",
+    "learning-platform"
+  ],
+  "author": "Dataleum",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "playwright": "^1.60.0"
+  }
+}

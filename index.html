@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dataleum Intelligence - Analytics Virtual Internship Simulator</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css?v=1781740056">
+</head>
+<body class="light-mode">
+  <div id="app-shell">
+    <!-- Top Navigation Bar -->
+    <header id="top-bar">
+      <div class="brand-section">
+        <img src="./assets/dataleum-logo.png" class="company-name-img" alt="Dataleum Intelligence" style="max-height: 55px; object-fit: contain; transform: scale(1.8); transform-origin: left center; margin-bottom: -4px; margin-right: 70px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/>
+        <div class="company-name" style="display:none;">Dataleum Intelligence</div>
+        <span class="dept-badge">Analytics Department</span>
+      </div>
+
+      <div class="status-dashboard">
+        <div class="stat-item">
+          <span class="stat-label">Timeline</span>
+          <span class="stat-value" id="timeline-value">Week 1</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Clearance Role</span>
+          <span class="stat-value" id="clearance-value">Junior Data Analyst</span>
+        </div>
+        
+        <div style="display: flex; align-items: center;">
+          <!-- Theme Toggle -->
+          <button class="btn btn-secondary" id="btn-dev-next" style="font-size: 11px; padding: 4px 8px; margin-right: 12px; border-color: var(--accent-orange); color: var(--accent-orange);">Skip Week >></button>
+          <button class="btn btn-secondary btn-icon" id="theme-toggle-btn" title="Toggle Light/Dark Mode" style="margin-right: 16px;">
+            <svg class="stroke-icon theme-sun" viewBox="0 0 24 24" style="width:16px; height:16px;"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="stroke-icon theme-moon hidden" viewBox="0 0 24 24" style="width:16px; height:16px;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          
+          <div class="user-profile" id="user-profile-trigger" title="View Employee ID Badge">
+            <div class="avatar" id="user-avatar">JD</div>
+            <div class="user-meta">
+              <span class="user-name" id="user-display-name">Junior Analyst</span>
+              <span class="user-role" id="user-display-role">Junior Data Analyst</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div id="main-container">
+      <!-- Primary Sidebar (Outlook Navigation) -->
+      <nav id="primary-sidebar" class="hidden">
+        <div class="nav-group">
+          <!-- Mail Tab -->
+          <div class="nav-item active" data-tab="mail" id="tab-mail">
+            <svg class="stroke-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            <span class="nav-badge" id="mail-unread-badge">1</span>
+            <span class="nav-item-label">Inbox</span>
+          </div>
+          <!-- Tasks Tab -->
+          <div class="nav-item" data-tab="tasks" id="tab-tasks">
+            <svg class="stroke-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span class="nav-item-label">Tasks</span>
+          </div>
+          <!-- Workspace Tab -->
+          <div class="nav-item" data-tab="workspace" id="tab-workspace">
+            <svg class="stroke-icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+            <span class="nav-item-label">Workspace</span>
+          </div>
+        </div>
+
+        <div class="nav-group">
+          <!-- Performance Tab -->
+          <div class="nav-item" data-tab="performance" id="tab-performance">
+            <svg class="stroke-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            <span class="nav-item-label">Performance Reviews</span>
+          </div>
+          <!-- Certificate Tab -->
+          <div class="nav-item" data-tab="certificate" id="tab-certificate">
+            <svg class="stroke-icon" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><rect x="7" y="10" width="10" height="7" rx="1"/></svg>
+            <span class="nav-item-label">Certification</span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Secondary Sidebar (Lists of items) -->
+      <aside id="secondary-sidebar" class="hidden">
+        <!-- Title Bar -->
+        <div class="sidebar-title-bar">
+          <span id="sidebar-list-title">Inbox</span>
+        </div>
+        <!-- Content List -->
+        <div class="sidebar-content-list" id="sidebar-list-content">
+          <!-- Dynamically populated -->
+        </div>
+      </aside>
+
+      <!-- Main Workspace Area -->
+      <main id="workspace-area">
+        <!-- Onboarding Panel (Initially visible) -->
+        <div id="onboarding-panel" class="onboarding-container">
+          <div class="onboarding-card-premium">
+            <!-- Left Side: Live ID Card Generator Preview -->
+            <div class="onboarding-preview-side">
+              <div class="onboarding-badge-preview-card">
+                <div class="badge-preview-header">
+                  <img src="./assets/dataleum-logo.png" alt="Dataleum" style="max-height: 20px; object-fit: contain; margin-bottom: 5px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/><div class="badge-preview-logo" style="display:none;">DTL</div>
+                  <div class="badge-preview-header-title">STAFF ANALYST PREVIEW</div>
+                </div>
+                <div class="badge-preview-body">
+                  <div class="badge-preview-avatar-container">
+                    <div class="badge-preview-avatar" id="live-avatar-preview">AM</div>
+                  </div>
+                  <h3 class="badge-preview-name" id="live-name-preview">Alex Mercer</h3>
+                  <div class="badge-preview-role">Junior Data Analyst</div>
+                  <div class="badge-preview-dept">Dataleum Intelligence</div>
+                  
+                  <div class="badge-preview-meta">
+                    <div class="meta-preview-item">
+                      <span class="meta-preview-label">MEMBER STATUS</span>
+                      <span class="meta-preview-value">● PENDING CLOCK-IN</span>
+                    </div>
+                  </div>
+                  
+                  <div class="badge-preview-barcode">
+                    <span class="barcode-preview-line w-2"></span>
+                    <span class="barcode-preview-line w-1"></span>
+                    <span class="barcode-preview-line w-3"></span>
+                    <span class="barcode-preview-line w-1"></span>
+                    <span class="barcode-preview-line w-2"></span>
+                    <span class="barcode-preview-line w-4"></span>
+                    <span class="barcode-preview-line w-1"></span>
+                    <span class="barcode-preview-line w-2"></span>
+                    <span class="barcode-preview-line w-3"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right Side: Registration & Onboarding details -->
+            <div class="onboarding-form-side">
+              <div class="onboarding-badge">PORTAL SYSTEM GATEWAY</div>
+              <div style="text-align: center; margin-top: 40px; margin-bottom: 40px;"><img src="./assets/dataleum-logo.png" alt="Dataleum Intelligence" style="max-height: 50px; transform: scale(2.0); transform-origin: center center; pointer-events: none;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/><h1 class="onboarding-h1" style="display:none;">Dataleum Intelligence</h1></div>
+              <p class="onboarding-p">Welcome to Dataleum Intelligence. Today you join us as a Junior Data Analyst to progress through a 4-week simulation program reproducing a live analytics role.</p>
+              
+              <div class="onboarding-steps-list">
+                <div class="onboarding-step-item">
+                  <span class="step-number">1</span>
+                  <div class="step-text">
+                    <strong>Extract & Query:</strong> Write clean SQL aggregate queries on client orders tables (Week 1).
+                  </div>
+                </div>
+                <div class="onboarding-step-item">
+                  <span class="step-number">2</span>
+                  <div class="step-text">
+                    <strong>Clean & Transform:</strong> Handle database anomalies, duplicates, and calculate revenue columns (Week 2).
+                  </div>
+                </div>
+                <div class="onboarding-step-item">
+                  <span class="step-number">3</span>
+                  <div class="step-text">
+                    <strong>Report & Present:</strong> Build interactive Power BI dashboard visuals and present slide decks to the CEO (Weeks 3 & 4).
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-top: 15px; margin-bottom: 20px;">
+                <label class="form-label" style="font-weight: 600; text-align: left;">Intern Full Name</label>
+                <input type="text" class="form-input" id="onboarding-name-input" value="Alex Mercer" placeholder="Enter your name...">
+              </div>
+
+              <button class="btn btn-primary w-full" id="btn-clock-in" style="padding: 12px; font-size: 14px; background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple)); border: none; box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);">
+                Clock In & Start First Day
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Workspace Header (Initially hidden during onboarding) -->
+        <div class="workspace-header hidden" id="workspace-header-bar">
+          <div class="workspace-title-group">
+            <h2 class="workspace-title" id="view-title">Welcome to Dataleum Intelligence</h2>
+            <p class="workspace-subtitle" id="view-subtitle">Select an email in your inbox to review your first assignment.</p>
+          </div>
+          <div class="workspace-actions" id="view-actions">
+            <!-- Dynamically populated buttons -->
+          </div>
+        </div>
+
+        <!-- Workspace Body (Initially hidden during onboarding) -->
+        <div class="workspace-body hidden" id="workspace-content">
+          <!-- Default Welcome / Mail View -->
+          <div id="default-mail-container" class="mail-body-container h-full">
+            <div class="text-center" style="margin: auto; max-width: 400px; padding: 40px 0;">
+              <svg class="stroke-icon" viewBox="0 0 24 24" style="width:64px; height:64px; color:var(--text-muted); margin-bottom:16px;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <h3>Outlook Inbox</h3>
+              <p style="color:var(--text-secondary); margin-top:8px; font-size:13px;">Click on any message in the list to read corporate communications, review guidelines, and launch project workspaces.</p>
+            </div>
+          </div>
+
+          <!-- Tasks Checklist View -->
+          <div id="tasks-panel" class="tasks-checklist-container hidden">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Week 1: SQL Data Extraction Workspace -->
+          <div id="sql-workspace" class="sql-workspace-layout h-full hidden">
+            <div class="sql-schema-sidebar">
+              <div class="schema-header">
+                <span>Deliverables Checklist</span>
+                <span class="badge badge-amber" id="sql-goals-count">0/4</span>
+              </div>
+              <div class="schema-list" id="sql-goals-list" style="flex: 0 0 auto; border-bottom: 1px solid var(--border-color); padding: 12px; display: flex; flex-direction: column; gap: 8px;">
+                <!-- Populated dynamically -->
+              </div>
+              
+              <div class="schema-header" style="border-top: none;">
+                <span>Database Schema</span>
+                <span class="badge badge-blue">SQL Server</span>
+              </div>
+              <div class="schema-list" id="schema-tree" style="flex: 1; overflow-y: auto;">
+                <!-- Schema tables and columns populated dynamically -->
+              </div>
+            </div>
+            <div class="sql-terminal-workspace">
+              <div class="editor-container">
+                <div class="sql-textarea-wrapper">
+                  <div class="editor-line-numbers" id="sql-editor-lines">1<br>2<br>3<br>4<br>5</div>
+                  <textarea class="sql-code-editor" id="sql-editor" spellcheck="false" placeholder="-- Write your SQL query here&#10;SELECT * FROM orders LIMIT 10;"></textarea>
+                </div>
+                <div class="sql-control-bar">
+                  <span style="font-size:11px; color:var(--text-muted); font-family:var(--font-mono);" id="query-cursor-pos">Ln 1, Col 1</span>
+                  <div class="flex gap-2">
+                    <button class="btn btn-secondary" id="btn-sql-clear">Clear</button>
+                    <button class="btn btn-primary" id="btn-sql-run">
+                      <svg class="stroke-icon" viewBox="0 0 24 24" style="width:14px; height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                      Run Query
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="results-panel">
+                <div class="results-header">
+                  <span id="results-count-label">Query Results (0 rows)</span>
+                  <button class="btn btn-secondary" style="padding:4px 8px; font-size:11px;" id="btn-sql-export" disabled>Export CSV</button>
+                </div>
+                <div class="results-table-container">
+                  <table class="data-table" id="sql-results-table">
+                    <thead>
+                      <tr><th>Run a query to view data</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>No query has been executed yet. Check schema details in the sidebar.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 2: Data Cleaning Workspace -->
+          <div id="cleaning-workspace" class="cleaning-workspace h-full hidden">
+            <div class="data-stats-bar">
+              <div class="stat-metric">
+                <span class="metric-dot" style="background-color:var(--accent-blue);"></span>
+                <span id="clean-rows-label">Total Rows: 100</span>
+              </div>
+              <div class="stat-metric">
+                <span class="metric-dot" style="background-color:var(--accent-warning);"></span>
+                <span id="clean-dups-label">Duplicates Detected: 4</span>
+              </div>
+              <div class="stat-metric">
+                <span class="metric-dot" style="background-color:var(--accent-danger);"></span>
+                <span id="clean-nulls-label">Missing Values: 6</span>
+              </div>
+              <div class="stat-metric" style="margin-left:auto;">
+                <span id="cleaning-progress-badge" class="badge badge-amber">Quality: 82%</span>
+              </div>
+            </div>
+            <div class="cleaning-layout">
+              <div class="cleaning-sidebar-ops">
+                <div class="schema-header">Power Query Tools</div>
+                <div class="cleaning-operations-list">
+                  <button class="cleaning-op-btn" data-op="deduplicate">
+                    <h4>Remove Duplicates</h4>
+                    <p>Find and purge redundant order entries based on unique Order ID.</p>
+                  </button>
+                  <button class="cleaning-op-btn" data-op="handle-nulls">
+                    <h4>Impute Missing Values</h4>
+                    <p>Replace blank prices/categories with standard average or fallback label.</p>
+                  </button>
+                  <button class="cleaning-op-btn" data-op="standardize-casing">
+                    <h4>Standardize Labels</h4>
+                    <p>Fix spelling & capitalization anomalies (e.g. "john doe" -> "John Doe").</p>
+                  </button>
+                  <button class="cleaning-op-btn" data-op="calculate-fields">
+                    <h4>Create Revenue Column</h4>
+                    <p>Insert a calculated column: Total Amount = Quantity * Price.</p>
+                  </button>
+                </div>
+                <div class="applied-steps-panel">
+                  <div class="applied-steps-header">Applied Steps</div>
+                  <div class="step-indicator-list" id="applied-steps-list">
+                    <div class="step-indicator-item"><span>Source: raw_dataset.csv</span></div>
+                  </div>
+                </div>
+                <div class="cleaning-submission-panel" style="padding: 16px; border-top: 1px solid var(--border-color); background-color: rgba(0,0,0,0.15); display: flex; flex-direction: column; gap: 8px; flex: 1; justify-content: flex-end;">
+                  <div class="applied-steps-header">File Submission</div>
+                  <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-secondary w-full" id="btn-download-raw-csv" style="font-size: 10px; padding: 6px 8px; flex: 1;">
+                      Download Raw CSV
+                    </button>
+                    <button class="btn btn-secondary w-full" id="btn-export-cleaned-csv" style="font-size: 10px; padding: 6px 8px; flex: 1;" disabled>
+                      Export Cleaned
+                    </button>
+                  </div>
+                  <div class="file-upload-zone" id="excel-upload-zone" style="border: 2px dashed var(--border-color); border-radius: var(--radius-md); padding: 32px 16px; text-align: center; cursor: pointer; background-color: rgba(255,255,255,0.01); transition: all 0.2s ease; position: relative;">
+                    <svg class="stroke-icon" viewBox="0 0 24 24" style="width: 28px; height: 28px; color: var(--accent-blue); margin: 0 auto 10px auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <div style="font-size: 11.5px; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);" id="excel-upload-text">Upload Cleaned Dataset (.zip, .json, .csv)</div>
+                    <div style="font-size: 9.5px; color: var(--text-muted);">Drop file here or click to browse</div>
+                    <input type="file" id="excel-file-input" accept=".zip,.json,.csv" style="display: none;" />
+                  </div>
+                  <div id="excel-upload-status" style="font-size: 10px; padding: 4px 6px; border-radius: var(--radius-sm); display: none;"></div>
+                </div>
+              </div>
+              <div class="cleaning-grid-workspace">
+                <div class="results-table-container" style="flex:1;">
+                  <table class="data-table" id="cleaning-grid-table">
+                    <!-- Cleaned grid data populated dynamically -->
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 3: Power BI Dashboard Builder (Offline) -->
+          <div id="bi-workspace" class="bi-workspace-layout h-full hidden" style="display: flex; flex-direction: column; padding: 32px; gap: 24px;">
+            <div style="background-color: var(--bg-card); padding: 24px; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+              <h2 style="margin-top: 0; font-size: 18px; margin-bottom: 12px; color: var(--text-primary);">Week 3 Task: Build an Executive Dashboard</h2>
+              <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 14px; line-height: 1.5;">
+                You must now use <strong>Power BI Desktop</strong> on your local machine to build the executive dashboard. Use the dataset you cleaned in Week 2.
+              </p>
+              <ul style="color: var(--text-secondary); font-size: 13px; line-height: 1.6; margin-left: 20px; margin-bottom: 0;">
+                <li>Download your cleaned dataset (if you haven't already).</li>
+                <li>Import the data into Power BI Desktop.</li>
+                <li>Build the dashboard following the requirements in the email from your manager.</li>
+                <li>Export your final dashboard as a PDF.</li>
+                <li>Upload both the <code>.pbix</code> file and the <code>.pdf</code> file here to submit your work.</li>
+              </ul>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+              <div class="file-upload-zone" id="pbix-upload-zone" style="border: 2px dashed var(--border-color); border-radius: var(--radius-lg); padding: 48px 24px; text-align: center; cursor: pointer; background-color: var(--bg-card); transition: all 0.2s ease;">
+                <svg class="stroke-icon" viewBox="0 0 24 24" style="width: 32px; height: 32px; color: var(--accent-blue); margin: 0 auto 16px auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div style="font-size: 16px; font-weight: 600; margin-bottom: 8px; color: var(--text-primary);" id="pbix-upload-text">Upload PBIX File (.pbix)</div>
+                <div style="font-size: 12px; color: var(--text-muted);">Click to browse or drag and drop</div>
+                <input type="file" id="pbix-file-input" accept=".pbix" style="display: none;" />
+              </div>
+              
+              <div class="file-upload-zone" id="pdf-upload-zone" style="border: 2px dashed var(--border-color); border-radius: var(--radius-lg); padding: 48px 24px; text-align: center; cursor: pointer; background-color: var(--bg-card); transition: all 0.2s ease;">
+                <svg class="stroke-icon" viewBox="0 0 24 24" style="width: 32px; height: 32px; color: var(--accent-red); margin: 0 auto 16px auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div style="font-size: 16px; font-weight: 600; margin-bottom: 8px; color: var(--text-primary);" id="pdf-upload-text">Upload Report PDF (.pdf)</div>
+                <div style="font-size: 12px; color: var(--text-muted);">Click to browse or drag and drop</div>
+                <input type="file" id="pdf-file-input" accept=".pdf" style="display: none;" />
+              </div>
+            </div>
+            
+            <div id="bi-upload-status" style="font-size: 14px; padding: 12px; border-radius: var(--radius-sm); display: none; text-align: center; margin-top: 12px;"></div>
+          </div>
+
+          <!-- Week 4: Slide Presentation Upload -->
+          <div id="presentation-workspace" class="h-full hidden" style="display: flex; flex-direction: column; padding: 32px; gap: 24px; width: 100%;">
+            <div style="background-color: var(--bg-card); padding: 24px; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+              <h2 style="margin-top: 0; font-size: 18px; margin-bottom: 12px; color: var(--text-primary);">Week 4 Task: Executive Presentation</h2>
+              <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 14px; line-height: 1.5;">
+                You must now compile a 5-slide executive presentation covering your findings and strategic recommendations.
+              </p>
+              <ul style="color: var(--text-secondary); font-size: 13px; line-height: 1.6; margin-left: 20px; margin-bottom: 0;">
+                <li>Create your presentation locally using PowerPoint, Keynote, or Google Slides.</li>
+                <li>Ensure you address the Business Problem, Methodology, Key Findings, Strategic Recommendations, and Financial Impact.</li>
+                <li>Export the final deck as a <code>.pptx</code> or <code>.pdf</code>.</li>
+                <li>Upload your presentation file here to submit it to the CEO.</li>
+              </ul>
+            </div>
+            
+            <div class="file-upload-zone" id="presentation-upload-zone" style="border: 2px dashed var(--border-color); border-radius: var(--radius-lg); padding: 48px 24px; text-align: center; cursor: pointer; background-color: var(--bg-card); transition: all 0.2s ease;">
+              <svg class="stroke-icon" viewBox="0 0 24 24" style="width: 32px; height: 32px; color: var(--accent-purple); margin: 0 auto 16px auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              <div style="font-size: 16px; font-weight: 600; margin-bottom: 8px; color: var(--text-primary);" id="presentation-upload-text">Upload Presentation Deck (.pptx or .pdf)</div>
+              <div style="font-size: 12px; color: var(--text-muted);">Click to browse or drag and drop</div>
+              <input type="file" id="presentation-file-input" accept=".pptx,.pdf" style="display: none;" />
+            </div>
+
+            <div id="presentation-upload-status" style="font-size: 14px; padding: 12px; border-radius: var(--radius-sm); display: none; text-align: center; margin-top: 12px;"></div>
+          </div>
+
+          <!-- Graduation Certification View -->
+          <div id="certificate-panel" class="mail-body-container h-full hidden">
+            <div class="text-center" style="margin-bottom: 24px;">
+              <h2>Program Completed Successfully!</h2>
+              <p style="color:var(--text-secondary); margin-top:4px;">You have finalized your 4-week virtual data analyst internship. Render and download your performance summaries below.</p>
+            </div>
+            <div id="certificate-render-target">
+              <!-- Certificate loaded here -->
+            </div>
+            <div class="flex gap-4 justify-center" style="margin-top:20px; margin-bottom: 40px;">
+              <button class="btn btn-primary" id="btn-print-certificate">
+                <svg class="stroke-icon" viewBox="0 0 24 24" style="width:14px; height:14px;"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print Certificate
+              </button>
+              <button class="btn btn-secondary" id="btn-download-portfolio">
+                <svg class="stroke-icon" viewBox="0 0 24 24" style="width:14px; height:14px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Portfolio Bundle
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Manager Performance Review Overlay (Modal) -->
+    <div class="review-overlay hidden" id="performance-modal">
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <img src="./assets/dataleum-logo.png" alt="Dataleum Intelligence" style="max-height: 25px; margin-bottom: 10px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/><div class="review-logo" style="display:none;">DATALEUM INTELLIGENCE</div>
+            <h3 class="review-title">Quarterly Performance Evaluation</h3>
+          </div>
+          <div class="score-badge-circle">
+            <span class="score-num" id="review-score">95%</span>
+            <span class="score-label">Score</span>
+          </div>
+        </div>
+        <div class="review-scrollable-body">
+          <div class="review-meta-grid">
+            <div class="review-meta-item">
+              <span class="review-meta-label">Employee Name</span>
+              <span class="review-meta-value" id="review-employee-name">Junior Analyst</span>
+            </div>
+            <div class="review-meta-item">
+              <span class="review-meta-label">Evaluation Period</span>
+              <span class="review-meta-value" id="review-period">Week 1 Review</span>
+            </div>
+            <div class="review-meta-item">
+              <span class="review-meta-label">Current Title</span>
+              <span class="review-meta-value" id="review-title-before">Junior Data Analyst</span>
+            </div>
+            <div class="review-meta-item">
+              <span class="review-meta-label">Promoted Title</span>
+              <span class="review-meta-value" id="review-title-after">Data Analyst</span>
+            </div>
+          </div>
+
+          <div class="review-section">
+            <span class="review-section-title">Manager Feedback Summary</span>
+            <p class="review-section-content" id="review-manager-comment">
+              Excellent job! You successfully resolved the SQL queries requested by the sales operations team. Your join logic was efficient and query syntax complied with relational database standards.
+            </p>
+          </div>
+
+          <div class="review-section">
+            <span class="review-section-title">Key Strengths</span>
+            <ul class="review-feedback-bullets" id="review-strengths">
+              <li>Demonstrated accurate aggregation functions (SUM, COUNT).</li>
+              <li>Handled inner and outer join filters correctly.</li>
+            </ul>
+          </div>
+
+          <div class="review-section">
+            <span class="review-section-title">Development Opportunities</span>
+            <ul class="review-feedback-bullets" id="review-improvements">
+              <li>Consider query optimization and indexing structures for future analysis.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="review-footer">
+          <button class="btn btn-primary" id="btn-sign-review">Sign & Progress to Next Week</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Profile Badge Modal -->
+    <div class="review-overlay hidden" id="profile-modal">
+      <div class="id-badge-card">
+        <div class="id-badge-header">
+          <img src="./assets/dataleum-logo.png" alt="Dataleum" style="max-height: 25px; object-fit: contain; margin-bottom: 5px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"/><div class="id-badge-logo" style="display:none;">DTL</div>
+          <div style="font-size:10px; font-weight:700; color:#cbd5e1; letter-spacing:1px;">STAFF ID BADGE</div>
+        </div>
+        <div class="id-badge-body">
+          <div class="id-badge-avatar" id="profile-card-avatar">JD</div>
+          <h2 class="id-badge-name" id="profile-card-name">Alex Mercer</h2>
+          <div class="id-badge-role" id="profile-card-role">Junior Data Analyst</div>
+          <div class="id-badge-dept">Analytics Department</div>
+          
+          <div class="id-badge-meta">
+            <div class="id-badge-meta-col">
+              <span class="id-badge-meta-label">ID NUMBER</span>
+              <span class="id-badge-meta-value">DTL-2026-8891</span>
+            </div>
+            <div class="id-badge-meta-col">
+              <span class="id-badge-meta-label">CARD STATUS</span>
+              <span class="id-badge-meta-value" style="color:var(--accent-success);">&#9679; ACTIVE</span>
+            </div>
+          </div>
+          
+          <!-- Barcode simulation -->
+          <div class="id-badge-barcode">
+            <div class="barcode-line w-2"></div><div class="barcode-line w-1"></div><div class="barcode-line w-3"></div><div class="barcode-line w-1"></div>
+            <div class="barcode-line w-2"></div><div class="barcode-line w-4"></div><div class="barcode-line w-1"></div><div class="barcode-line w-2"></div>
+            <div class="barcode-line w-3"></div><div class="barcode-line w-1"></div><div class="barcode-line w-2"></div><div class="barcode-line w-1"></div>
+          </div>
+        </div>
+        <div class="id-badge-footer">
+          <button class="btn btn-secondary w-full" id="btn-close-profile-modal">Close Badge</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript Modules -->
+  <!-- Chart.js removed as Week 3 is now offline -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script type="module" src="js/app.js?v=1781740056"></script>
+</body>
+</html>
